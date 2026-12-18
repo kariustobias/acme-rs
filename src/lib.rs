@@ -60,7 +60,7 @@ mod types;
 /// module heavily uses the `serde_json` and `openssl` libaries.
 pub mod util;
 
-const KEY_WIDTH: u32 = 2048;
+const KEY_WIDTH: u32 = 3072;
 
 /// Generates a certificate for a certain domain. This method contains the logic for communicating with
 /// the server in order to authenticate for the certificate. The keypair that's passed to this method is
